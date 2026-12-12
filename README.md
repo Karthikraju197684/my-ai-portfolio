@@ -1,1 +1,2 @@
-# my-ai-portfolio
+#  Name : P.K.Karthikraju
+#  Department : EEE
