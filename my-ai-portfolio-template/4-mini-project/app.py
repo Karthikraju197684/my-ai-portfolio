@@ -14,7 +14,7 @@ REQUIRED_COLUMNS = {"txn_date", "narration", "debit", "credit", "balance"}
 CATEGORIES = {"Food", "Rent", "Shopping", "Salary", "Transfer", "EMI", "Other"}
 BATCH_SIZE = 50
 LOW_CONFIDENCE_THRESHOLD = 0.65
-MODEL = "llama-3.3-70b-versatile"
+MODEL = "openai/gpt-oss-120b"
 
 
 def load_transactions(file_bytes: bytes) -> pd.DataFrame:
